@@ -2,10 +2,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hammad%20Farooq&fontSize=58&fontColor=ffffff&fontAlignY=34&desc=Data%20Scientist%20%7C%20Machine%20Learning%20%7C%20Generative%20AI&descAlignY=54&descSize=20&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hammad%20Farooq&fontSize=58&fontColor=ffffff&fontAlignY=34&desc=Data%20Scientist%20%7C%20AI%2FML%20Engineer&descAlignY=54&descSize=22&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/hammadfarooq-ai">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=2x+Kaggle+Grandmaster+%E2%80%94+Ranked+%2315+Globally;Predictive+Modeling+%E2%80%A2+Deep+Learning+%E2%80%A2+LLM+Systems;Turning+Messy+Data+Into+Production+Decisions;620%2B+Notebooks+%E2%80%A2+154%2B+Datasets+%E2%80%A2+5%2B+Years" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Data+Scientist+%7C+AI%2FML+Engineer;Agentic+AI+%E2%80%A2+RAG+%E2%80%A2+LLM+Evals+%E2%80%A2+LLMOps;Forecasting+%E2%80%A2+Predictive+Analytics+%E2%80%A2+NLP;Exploring+AGI%2C+AI+Reasoning+%26+Alignment;Turning+Messy+Data+Into+Production+Decisions" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -13,7 +13,7 @@
 <!-- ─────────────── SOCIAL BADGES ─────────────── -->
 <p>
   <a href="https://www.linkedin.com/in/hammadfarooq-ai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.kaggle.com/malikhammadfarooq"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <a href="https://www.kaggle.com/YOUR_NEW_KAGGLE_USERNAME"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <a href="https://medium.com/@hammad-farooq"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="https://www.youtube.com/@Guidinglight-2747"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://x.com/HammadFarooq_SI"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
@@ -24,7 +24,7 @@
   <img src="https://komarev.com/ghpvc/?username=hammadfarooq-ai&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views"/>
   <img src="https://img.shields.io/badge/Based%20in-Lahore,%20Pakistan-1f2937?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Location"/>
   <img src="https://img.shields.io/badge/Open%20to-Remote%20%26%20Relocation-16a34a?style=flat-square&logo=briefcase&logoColor=white" alt="Availability"/>
-  <img src="https://img.shields.io/badge/Focus-ML%20%7C%20RAG%20%7C%20MLOps-6D28D9?style=flat-square&logo=probot&logoColor=white" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Focus-ML%20%7C%20Agentic%20AI%20%7C%20LLMOps-6D28D9?style=flat-square&logo=probot&logoColor=white" alt="Focus"/>
 </p>
 
 </div>
@@ -38,24 +38,24 @@
 <table>
 <tr>
 <td align="center" width="20%">
-  <img src="https://img.icons8.com/fluency/56/medal2.png" width="42"/><br/>
-  <b>2x</b><br/><sub>Kaggle Grandmaster</sub>
-</td>
-<td align="center" width="20%">
-  <img src="https://img.icons8.com/fluency/56/prize.png" width="42"/><br/>
-  <b>#15</b><br/><sub>Global Rank</sub>
-</td>
-<td align="center" width="20%">
-  <img src="https://img.icons8.com/fluency/56/jupyter.png" width="42"/><br/>
-  <b>620+</b><br/><sub>Notebooks</sub>
-</td>
-<td align="center" width="20%">
-  <img src="https://img.icons8.com/fluency/56/database.png" width="42"/><br/>
-  <b>154+</b><br/><sub>Datasets</sub>
-</td>
-<td align="center" width="20%">
   <img src="https://img.icons8.com/fluency/56/timeline.png" width="42"/><br/>
-  <b>5+ yrs</b><br/><sub>Experience</sub>
+  <b>3+ yrs</b><br/><sub>Industry Experience</sub>
+</td>
+<td align="center" width="20%">
+  <img src="https://img.icons8.com/fluency/56/combo-chart.png" width="42"/><br/>
+  <b>7.4M</b><br/><sub>Rows Forecasted</sub>
+</td>
+<td align="center" width="20%">
+  <img src="https://img.icons8.com/fluency/56/bot.png" width="42"/><br/>
+  <b>4</b><br/><sub>Production AI Systems</sub>
+</td>
+<td align="center" width="20%">
+  <img src="https://img.icons8.com/fluency/56/microphone.png" width="42"/><br/>
+  <b>1,335</b><br/><sub>Summer School Audience</sub>
+</td>
+<td align="center" width="20%">
+  <img src="https://img.icons8.com/fluency/56/certificate.png" width="42"/><br/>
+  <b>5</b><br/><sub>Pro Certificates</sub>
 </td>
 </tr>
 </table>
@@ -73,32 +73,62 @@
 ```python
 class HammadFarooq:
     def __init__(self):
-        self.role       = "Data Scientist & AI Developer"
-        self.experience = "5+ years"
-        self.focus      = ["Predictive Analytics",
-                           "Machine Learning",
-                           "LLM / RAG Systems"]
-        self.domains    = ["Finance", "Real Estate",
-                           "Legal-Tech", "Healthcare", "BI"]
-        self.rank       = "2x Kaggle Grandmaster (#15 Global)"
+        self.role        = "Data Scientist | AI/ML Engineer"
+        self.experience  = "3+ years"
+        self.focus       = ["Predictive Analytics", "Agentic AI",
+                            "RAG & LLM Evals", "MLOps / LLMOps"]
+        self.domains     = ["Finance", "Real Estate",
+                            "Legal-Tech", "Healthcare", "BI"]
+        self.competes_in = ["Kaggle", "ARC-AGI", "NVIDIA Reasoning"]
+        self.interests   = ["AGI", "ASI", "AI Reasoning",
+                            "AI Alignment & Safety"]
 
     def what_i_do(self):
-        return ("EDA -> Feature Engineering -> Modeling -> "
-                "Validation -> Deployment -> Monitoring")
+        return ("EDA -> Features -> Modeling -> Validation "
+                "-> Deployment -> Monitoring")
 ```
 
-> **Data Scientist with 5+ years** of experience building, deploying, and monitoring machine learning
-> models — classification, regression, clustering, and time-series forecasting — for clients across
-> finance, real estate, legal-tech, healthcare, and enterprise business intelligence.
+> I'm a **data scientist and AI/ML engineer** who builds machine learning models and LLM applications
+> and gets them running in production. Over the past three years I've worked with clients in finance,
+> real estate, legal-tech, and healthcare on forecasting, NLP, and recommendation problems.
 
-- 🔭 &nbsp;Building **multi-agent LLM platforms** and **production ML pipelines**
-- 🏆 &nbsp;**2x Kaggle Grandmaster** — ranked **#15 globally** in both *Datasets* and *Notebooks*
-- 📈 &nbsp;**620+** public notebooks · **154+** datasets · fully reproducible experiment repositories
+- 🔭 &nbsp;Building **agentic AI systems**, **multi-agent workflows** and **production ML pipelines**
+- 📈 &nbsp;Latest: a **retail demand forecasting system** on **7.4M rows** with a FastAPI + React stack
+- 🧪 &nbsp;Competing on **Kaggle** and in **ARC-AGI**, the reasoning benchmark for Artificial General Intelligence
 - 🎓 &nbsp;Invited speaker, **AI Technologies Summer School 2026** (Ivan Franko National University, Ukraine)
-- 🎥 &nbsp;Sharing insights on [**YouTube**](https://www.youtube.com/@Guidinglight-2747) and [**Medium**](https://medium.com/@hammad-farooq)
-- 💬 &nbsp;Ask me about **ML pipelines, RAG architectures, forecasting, and MLOps on Azure**
+- 🎥 &nbsp;Sharing what I learn on [**YouTube**](https://www.youtube.com/@Guidinglight-2747) and [**Medium**](https://medium.com/@hammad-farooq)
+- 💬 &nbsp;Ask me about **forecasting, RAG, LLM evals, guardrails and MLOps on Azure**
 
 <br clear="right"/>
+
+---
+
+<!-- ═══════════════════════════════ CAREER TIMELINE ═══════════════════════════════ -->
+
+## <img src="https://media.giphy.com/media/UVG0BN8TOMKkPOJS6e/giphy.gif" width="28"> &nbsp;Career Timeline
+
+```mermaid
+gantt
+    title Experience
+    dateFormat YYYY-MM
+    axisFormat %b %Y
+    section seKer AI
+    Data Scientist and AI Developer (Remote)       :active, s1, 2023-05, 2026-10
+    section Independent
+    Data Scientist and Kaggle Competitor           :active, s2, 2025-02, 2026-10
+    section IT Loops
+    AI Engineer (Part-Time)                        :done,   s3, 2025-02, 2026-05
+```
+
+<div align="center">
+
+| Role | Company | Period | Highlights |
+|:--|:--|:--|:--|
+| 🧠 **Data Scientist & AI Developer** | seKer AI (Remote) | May 2023 – Present | Client ML models, RAG systems, FastAPI deployment, drift monitoring |
+| 🏆 **Independent Data Scientist & Kaggle Competitor** | Self-Employed | Feb 2025 – Present | Kaggle, ARC-AGI, NVIDIA reasoning, ByT5 fine-tuning |
+| ⚙️ **AI Engineer (Part-Time)** | IT Loops | Feb 2025 – May 2026 | Predictive models, chatbots, CI/CD, n8n / Make / Zapier automation |
+
+</div>
 
 ---
 
@@ -112,13 +142,13 @@ flowchart LR
     B --> C[Feature<br/>Engineering]
     C --> D{Modeling}
     D --> E[Classification<br/>Regression<br/>Clustering]
-    D --> F[Forecasting<br/>ARIMA / TS]
+    D --> F[Forecasting<br/>LightGBM / ARIMA]
     D --> G[Deep Learning<br/>Transformers / CNN]
     E --> H[Validation &<br/>Evaluation]
     F --> H
     G --> H
     H --> I[FastAPI +<br/>Docker]
-    I --> J[Azure ML<br/>Deployment]
+    I --> J[Azure ML / Cloud<br/>Deployment]
     J --> K([Monitoring &<br/>Drift Guardrails])
 
     classDef src fill:#0F2027,stroke:#38BDF8,stroke-width:2px,color:#ffffff
@@ -136,14 +166,180 @@ flowchart LR
 
 | Stage | What I Actually Do |
 |:--|:--|
-| 🔍 **Explore** | Statistical EDA, hypothesis & A/B testing, data quality auditing |
-| 🧱 **Engineer** | Feature design, encoding, scaling, leakage checks, PySpark pipelines |
-| 🧠 **Model** | Random Forest, Gradient Boosting, ARIMA, CNN, transfer learning, fine-tuning |
-| 📏 **Validate** | Cross-validation, metric selection, error analysis, calibration |
-| 🚀 **Ship** | FastAPI services, Docker images, CI/CD on GitHub, Azure ML |
-| 📡 **Monitor** | Drift detection, prediction-quality checks, safety guardrails |
+| 🔍 **Explore** | Statistical EDA, hypothesis & A/B testing, data quality checks |
+| 🧱 **Engineer** | Feature design, lags & rolling stats, leakage tests, PySpark pipelines |
+| 🧠 **Model** | XGBoost, LightGBM, Random Forest, ARIMA, CNNs, transformer fine-tuning |
+| 📏 **Validate** | Time-based splits, group K-fold, error analysis, prediction intervals |
+| 🚀 **Ship** | FastAPI services, Docker, CI/CD on GitHub, Azure ML, Vercel + Railway |
+| 📡 **Monitor** | Drift detection, LLM evals, guardrails, audit logs |
 
 </div>
+
+---
+
+<!-- ═══════════════════════════════ FEATURED PROJECTS ═══════════════════════════════ -->
+
+## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> &nbsp;Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 [Retail Sales Prediction System](https://github.com/hammadfarooq-ai/retail-sales-prediction-system)
+7-day demand forecasts for **6,400+ store-product pairs** from **7.4M** rows of Kaggle retail data.
+
+- 7 models compared on a time-based split
+- **LightGBM (Tweedie)**: **19% lower MAE** than a naive baseline
+- **4.4% WAPE** on daily store totals · 80% intervals hit **81%** coverage
+- FastAPI + PostgreSQL + React dashboard · **100+ tests**
+
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=microsoft&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚖️ Loophole Larry: Multi-Agent Legal AI
+A legal assistant for UK Legal Aid & CPD built on a **citation-gated RAG** pipeline.
+
+- Answers only when it can cite a source, abstains otherwise
+- Fact-to-precedent case matching, **≥85% precision** target
+- Personalised CPD course recommender
+- Guardrails, refusal handling and full audit traces
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![GPT-4o](https://img.shields.io/badge/GPT--4o-412991?style=flat-square&logo=openai&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏠 Demand Scoring Engine (Real Estate SaaS)
+Ranks **14,000+ properties** by expected demand for an executive dashboard.
+
+- Features from listings, supply and lead activity
+- Scores served through a FastAPI endpoint
+- Automated processing and lead reporting
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-6D28D9?style=flat-square&logo=probot&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 📞 AI Voice Legal Intake Assistant
+A voice agent that handles a law firm's client intake calls end to end.
+
+- Live speech-to-text and text-to-speech
+- Structured data extraction into PostgreSQL
+- Twilio call routing and automatic CRM handoff
+
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![Deepgram](https://img.shields.io/badge/Deepgram-13EF93?style=flat-square&logoColor=black)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ═══════════════════════════════ RETAIL FORECASTING ═══════════════════════════════ -->
+
+## <img src="https://media.giphy.com/media/ZDsSQwGyvoEQM6bQKW/giphy.gif" width="28"> &nbsp;Inside the Retail Forecasting System
+
+```mermaid
+flowchart LR
+    R[(7.4M sales rows<br/>Kaggle CSVs)] --> P[Prepare &<br/>Clean]
+    P --> F[33 Leakage-safe<br/>Features]
+    F --> S{Chronological<br/>Train / Val / Test}
+    S --> M[7 Models<br/>Compared]
+    M --> B[LightGBM<br/>Tweedie]
+    B --> A[FastAPI +<br/>PostgreSQL]
+    A --> UI([React<br/>Dashboard])
+
+    classDef data fill:#0F2027,stroke:#38BDF8,stroke-width:2px,color:#ffffff
+    classDef step fill:#1f2937,stroke:#38BDF8,color:#e5e7eb
+    classDef best fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#ffffff
+    class R,UI data
+    class P,F,S,M,A step
+    class B best
+```
+
+```mermaid
+xychart-beta
+    title "Test MAE by model (lower is better)"
+    x-axis ["Naive weekday", "Naive 28d avg", "Ridge", "XGBoost", "LightGBM", "Random Forest", "LGBM Tweedie"]
+    y-axis "MAE (units per store-product-day)" 2.8 --> 3.8
+    bar [3.710, 3.438, 3.343, 3.146, 3.132, 3.119, 3.008]
+```
+
+<div align="center">
+
+| Metric (held-out test, 6 weeks) | Result |
+|:--|:--:|
+| MAE vs. same-weekday baseline | **−19.3%** |
+| WAPE, daily store totals | **4.4%** |
+| WAPE, all-store daily totals | **3.1%** |
+| 80% prediction interval coverage | **81.0%** |
+| Automated tests (Python + frontend) | **102** |
+
+</div>
+
+---
+
+<!-- ═══════════════════════════════ AGENTIC AI ═══════════════════════════════ -->
+
+## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> &nbsp;A RAG + Agentic AI System I Ship
+
+```mermaid
+flowchart TB
+    subgraph ING[" 📥  Ingestion "]
+        D1[Documents] --> CH[Chunking]
+        CH --> EM[Embeddings]
+        EM --> VS[(FAISS / Chroma)]
+    end
+
+    subgraph AGT[" 🤖  Agent Orchestration "]
+        Q([User Query]) --> RT{Router Agent}
+        RT --> T1[Q&A Agent]
+        RT --> T2[Case-Matching Agent]
+        RT --> T3[Recommender Agent]
+        RT --> T4[Eligibility Tool]
+    end
+
+    subgraph RET[" 🔎  Retrieval "]
+        T1 --> HY[Hybrid Search<br/>semantic + keyword]
+        VS --> HY
+        HY --> RR[Citation Gate]
+    end
+
+    subgraph GEN[" 🧠  Generation & Safety "]
+        RR --> LLM[GPT-4o / Ollama]
+        LLM --> GR{Guardrails &<br/>Entailment Check}
+        GR -->|supported| ANS([Cited Answer])
+        GR -->|unsupported| ABS([Honest Abstention])
+    end
+
+    T2 --> EV
+    T3 --> EV
+    T4 --> EV
+    ANS --> EV[LLM Evals &<br/>Audit Logging]
+    ABS --> EV
+
+    classDef box fill:#1f2937,stroke:#38BDF8,color:#e5e7eb
+    classDef store fill:#312e81,stroke:#818cf8,color:#ffffff
+    classDef out fill:#064e3b,stroke:#34d399,color:#ffffff
+    class D1,CH,EM,HY,RR,LLM,EV,T1,T2,T3,T4 box
+    class VS,RT store
+    class ANS,ABS,Q,GR out
+```
 
 ---
 
@@ -154,7 +350,7 @@ flowchart LR
 <div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,flask,docker,azure,postgres,mysql,git,github,githubactions,vscode,cpp,c,linux,anaconda,redis&perline=10" alt="Skill icons" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,flask,docker,azure,postgres,mysql,react,ts,git,github,githubactions,vscode,linux,anaconda,redis&perline=10" alt="Skill icons" />
 </a>
 
 <br/><br/>
@@ -165,8 +361,8 @@ flowchart LR
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 #### 📊 &nbsp;Analysis & Visualization
 
@@ -182,11 +378,12 @@ flowchart LR
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge&logo=microsoft&logoColor=white)
+![Transformers](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
-#### 🧬 &nbsp;Generative AI & LLM Engineering
+#### 🧬 &nbsp;Generative AI & Agentic AI
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![GPT-4o](https://img.shields.io/badge/GPT--4o-412991?style=for-the-badge&logo=openai&logoColor=white)
@@ -194,8 +391,17 @@ flowchart LR
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![Chroma](https://img.shields.io/badge/Chroma-FF6B6B?style=for-the-badge&logo=databricks&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG%20Pipelines-6D28D9?style=for-the-badge&logo=probot&logoColor=white)
+![Agents](https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=for-the-badge&logo=probot&logoColor=white)
+![Tool Calling](https://img.shields.io/badge/Tool%20Calling-4C1D95?style=for-the-badge&logo=openai&logoColor=white)
 
-#### ⚙️ &nbsp;Backend, Cloud & MLOps
+#### 🛡️ &nbsp;LLM Evaluation & Responsible AI
+
+![LLM Evals](https://img.shields.io/badge/LLM%20Evals-0EA5E9?style=for-the-badge&logo=checkmarx&logoColor=white)
+![Guardrails](https://img.shields.io/badge/Guardrails-16A34A?style=for-the-badge&logo=adguard&logoColor=white)
+![Hallucination](https://img.shields.io/badge/Hallucination%20Reduction-DC2626?style=for-the-badge&logo=target&logoColor=white)
+![AI Safety](https://img.shields.io/badge/AI%20Safety-1E293B?style=for-the-badge&logo=shield&logoColor=white)
+
+#### ⚙️ &nbsp;Backend, Cloud, MLOps & LLMOps
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -203,7 +409,8 @@ flowchart LR
 ![Azure ML](https://img.shields.io/badge/Azure%20ML-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 #### 🔗 &nbsp;Automation & Tooling
@@ -212,7 +419,8 @@ flowchart LR
 ![Make](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
 ![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 </div>
 
@@ -229,10 +437,10 @@ flowchart LR
 ```mermaid
 pie showData
     title Focus Areas
-    "Machine Learning & Modeling" : 35
-    "Generative AI / RAG & Agents" : 30
+    "Machine Learning & Forecasting" : 35
+    "Agentic AI, RAG & LLM Evals" : 30
     "Data Engineering & Pipelines" : 20
-    "MLOps & Deployment" : 15
+    "MLOps & LLMOps" : 15
 ```
 
 </td>
@@ -242,11 +450,11 @@ pie showData
 
 ![ML](https://img.shields.io/badge/Machine%20Learning-████████░░%2085%25-38BDF8?style=for-the-badge&labelColor=0D1117)
 
-![GenAI](https://img.shields.io/badge/Generative%20AI%20%26%20RAG-████████░░%2085%25-6D28D9?style=for-the-badge&labelColor=0D1117)
+![GenAI](https://img.shields.io/badge/Agentic%20AI%20%26%20RAG-████████░░%2085%25-6D28D9?style=for-the-badge&labelColor=0D1117)
 
 ![Data](https://img.shields.io/badge/Data%20Engineering-███████░░░%2075%25-16A34A?style=for-the-badge&labelColor=0D1117)
 
-![MLOps](https://img.shields.io/badge/MLOps%20%26%20Cloud-██████░░░░%2070%25-0078D4?style=for-the-badge&labelColor=0D1117)
+![MLOps](https://img.shields.io/badge/MLOps%20%26%20LLMOps-██████░░░░%2070%25-0078D4?style=for-the-badge&labelColor=0D1117)
 
 ![Viz](https://img.shields.io/badge/Analytics%20%26%20BI-███████░░░%2080%25-F37626?style=for-the-badge&labelColor=0D1117)
 
@@ -256,40 +464,37 @@ pie showData
 
 ---
 
-<!-- ═══════════════════════════════ RAG ARCHITECTURE ═══════════════════════════════ -->
+<!-- ═══════════════════════════════ RESEARCH INTERESTS ═══════════════════════════════ -->
 
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> &nbsp;A RAG System I Ship
+## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="28"> &nbsp;Research Interests
+
+<div align="center">
+
+![AGI](https://img.shields.io/badge/Artificial%20General%20Intelligence-AGI-0F172A?style=for-the-badge&labelColor=6D28D9)
+![ASI](https://img.shields.io/badge/Artificial%20Superintelligence-ASI-0F172A?style=for-the-badge&labelColor=DB2777)
+![Reasoning](https://img.shields.io/badge/AI-Reasoning-0F172A?style=for-the-badge&labelColor=0EA5E9)
+![Alignment](https://img.shields.io/badge/AI-Alignment%20%26%20Safety-0F172A?style=for-the-badge&labelColor=16A34A)
+
+</div>
 
 ```mermaid
-flowchart TB
-    subgraph ING[" 📥  Ingestion "]
-        D1[Documents] --> CH[Chunking]
-        CH --> EM[Embeddings]
-        EM --> VS[(FAISS / Chroma)]
-    end
-
-    subgraph RET[" 🔎  Retrieval "]
-        Q([User Query]) --> HY[Hybrid Search<br/>semantic + keyword]
-        VS --> HY
-        HY --> RR[Re-rank &<br/>Citation Gate]
-    end
-
-    subgraph GEN[" 🧠  Generation "]
-        RR --> LLM[GPT-4o / Ollama]
-        LLM --> GR{Guardrails &<br/>Entailment Check}
-        GR -->|supported| ANS([Cited Answer])
-        GR -->|unsupported| ABS([Honest Abstention])
-    end
-
-    ANS --> EV[Eval & Logging]
-    ABS --> EV
-
-    classDef box fill:#1f2937,stroke:#38BDF8,color:#e5e7eb
-    classDef store fill:#312e81,stroke:#818cf8,color:#ffffff
-    classDef out fill:#064e3b,stroke:#34d399,color:#ffffff
-    class D1,CH,EM,HY,RR,LLM,EV box
-    class VS store
-    class ANS,ABS,Q,GR out
+mindmap
+  root((My AI Research Path))
+    AI Reasoning
+      ARC-AGI challenge
+      NVIDIA reasoning benchmarks
+    Language Models
+      ByT5 fine-tuning
+      Low-resource translation
+      Legal information retrieval
+    Trustworthy AI
+      Guardrails
+      Citation grounding
+      LLM evals
+    Long-term
+      AGI
+      ASI
+      Alignment and safety
 ```
 
 ---
@@ -321,12 +526,11 @@ flowchart TB
 
 | 🏅 | Achievement |
 |:--:|:---|
-| 🥇 | **2x Kaggle Grandmaster** — Datasets **#15** and Notebooks **#15** globally |
-| 📚 | **620+** public notebooks and **154+** datasets, thousands of views across the community |
-| 🧠 | **32nd / 2,673 teams** — Akkadian Translation competition (fine-tuned ByT5) |
-| 🎤 | Invited speaker, **AI Technologies Summer School 2026** — Ivan Franko National University, Ukraine<br/>*70 speakers · 21 countries · 1,335 participants · Certificate of Gratitude* |
-| 🚀 | **LabLab.ai Hackathon** competitor — shipped working ML solutions under real-world constraints |
-| 🧪 | Global research challenges — **ARC-AGI**, Legal Information Retrieval, **NVIDIA** reasoning benchmarks |
+| 🎤 | Invited speaker, **AI Technologies Summer School 2026** · Ivan Franko National University, Ukraine<br/>*70 speakers · 21 countries · 1,335 participants · Certificate of Gratitude* |
+| 🧪 | Competitor in **ARC-AGI**, **Legal Information Retrieval** and **NVIDIA** reasoning benchmarks |
+| 🏛️ | Fine-tuned **ByT5** transformers for low-resource **Akkadian** translation on Kaggle |
+| 📈 | Built a **retail forecasting system** that beat a naive baseline by **19% MAE** on 7.4M rows |
+| 🚀 | **LabLab.ai Hackathon** competitor · shipped working ML solutions under real-world constraints |
 
 </div>
 
@@ -343,7 +547,6 @@ flowchart TB
 <a href="https://www.coursera.org/account/accomplishments/professional-cert/QFL9NO24AM7X"><img src="https://img.shields.io/badge/Microsoft-AI%20%26%20ML%20Engineering-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft AI and ML Engineering"/></a>
 <a href="https://www.coursera.org/account/accomplishments/specialization/AXVDK22Y3XT4"><img src="https://img.shields.io/badge/U.%20of%20Michigan-Statistics%20with%20Python-00274C?style=for-the-badge&logo=coursera&logoColor=white" alt="Statistics with Python"/></a>
 <a href="https://www.coursera.org/"><img src="https://img.shields.io/badge/Meta-Full%20Stack%20Developer-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Full Stack Developer"/></a>
-<img src="https://img.shields.io/badge/IBM-AI%20Engineering-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM AI Engineering"/>
 
 <br/><br/>
 
@@ -356,7 +559,7 @@ flowchart TB
 </td>
 <td align="center" width="50%">
   <img src="https://img.icons8.com/fluency/48/books.png" width="38"/><br/>
-  <b>ICS — Computer Science</b><br/>
+  <b>ICS · Computer Science</b><br/>
   <sub>Punjab Group of Colleges</sub>
 </td>
 </tr>
@@ -372,11 +575,11 @@ flowchart TB
 
 <div align="center">
 
-**Open to data science, machine learning and AI engineering roles — remote or relocation.**
+**Open to Data Scientist, ML Engineer and AI Engineer roles, remote or with relocation.**
 
 <a href="mailto:hammadfarooq470@gmail.com"><img src="https://img.shields.io/badge/hammadfarooq470@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/hammadfarooq-ai/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.kaggle.com/malikhammadfarooq"><img src="https://img.shields.io/badge/See%20my%20Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+<a href="https://www.kaggle.com/YOUR_NEW_KAGGLE_USERNAME"><img src="https://img.shields.io/badge/See%20my%20Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
 
 <br/><br/>
 
@@ -384,11 +587,11 @@ flowchart TB
 
 <br/>
 
-> *"Data is the raw material — the value is in the decision it enables."*
+> *"Data is the raw material. The value is in the decision it enables."*
 
 <br/>
 
-⭐️ &nbsp;From [**@hammadfarooq-ai**](https://github.com/hammadfarooq-ai) — thanks for stopping by!
+⭐️ &nbsp;From [**@hammadfarooq-ai**](https://github.com/hammadfarooq-ai) · thanks for stopping by!
 
 </div>
 
