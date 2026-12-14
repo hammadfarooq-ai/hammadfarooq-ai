@@ -1,0 +1,37 @@
+# Put this file at .github/workflows/snake.yml in the hammadfarooq-ai/hammadfarooq-ai repository.
+# It draws the contribution snake shown at the bottom of the profile README and
+# publishes it to the `output` branch.
+name: GitHub Snake Game
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # daily at midnight UTC
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write # needed to push the images to the output branch
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#c2410c&color_dots=#f2eee6,#f6c7a8,#f39b6b,#ea5a1f,#b53c0c
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#ff7a45&color_dots=#1a1915,#5a2a14,#9c2f08,#ea5a1f,#ff9466&color_background=#0d1117
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "Update snake animation [skip ci]"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
